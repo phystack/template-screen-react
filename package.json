@@ -2,6 +2,7 @@
   "name": "phystack-template-screen-react",
   "version": "0.4.0",
   "description": "PhyStack Screen App Template (React)",
+  "license": "MIT",
   "private": true,
   "application-type": "screen",
   "homepage": "./",
