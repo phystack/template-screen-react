@@ -1,6 +1,7 @@
 {
   "name": "phystack-template-screen-react",
   "version": "0.4.0",
+  "license": "MIT",
   "private": true,
   "application-type": "screen",
   "homepage": "./",
