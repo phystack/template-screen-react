@@ -462,19 +462,19 @@
   resolved "https://registry.yarnpkg.com/@ombori/grid-reports/-/grid-reports-3.92.13.tgz#1f254dd031405d990cfe0529c84f3128a0df9079"
   integrity sha512-IMhjoinTW7juTbH9xrslNno2WcLwF1uYQ7e1LXGlP0RXYGmddEhZmgpyL8FhD8emImSE8QX6EacEqevolp0/8g==
 
-"@phystack/cli@^6.2.2":
-  version "6.2.2"
-  resolved "https://registry.yarnpkg.com/@phystack/cli/-/cli-6.2.2.tgz#1ec68aea5d8b238dfbe9ad2e55c89b0e5a4f9766"
-  integrity sha512-oMaAtjarKAQsac/qTolJe5s9SucjhoA97g6DeXGRlaFVcBRuEd/Y5+dEtXP5/KFXcjzigfu0CWahD6n5/pJLKg==
+"@phystack/cli@^7.3.2":
+  version "7.3.2"
+  resolved "https://registry.yarnpkg.com/@phystack/cli/-/cli-7.3.2.tgz#1fc6a583c2c4d37b8365782afb28dee530a21fe2"
+  integrity sha512-IriH1aCmVXofAuDKLi6A/YFnVrmgtwKFugyXQV3OyFFm4+yI2tCQmhJmbzCoXIOSuopzpyfz6X6G1fkTGh9DQA==
   optionalDependencies:
-    "@phystack/phy-darwin-arm64" "6.2.2"
-    "@phystack/phy-darwin-x64" "6.2.2"
-    "@phystack/phy-linux-arm64" "6.2.2"
-    "@phystack/phy-linux-arm64-musl" "6.2.2"
-    "@phystack/phy-linux-x64" "6.2.2"
-    "@phystack/phy-linux-x64-musl" "6.2.2"
-    "@phystack/phy-win32-arm64" "6.2.2"
-    "@phystack/phy-win32-x64" "6.2.2"
+    "@phystack/phy-darwin-arm64" "7.3.2"
+    "@phystack/phy-darwin-x64" "7.3.2"
+    "@phystack/phy-linux-arm64" "7.3.2"
+    "@phystack/phy-linux-arm64-musl" "7.3.2"
+    "@phystack/phy-linux-x64" "7.3.2"
+    "@phystack/phy-linux-x64-musl" "7.3.2"
+    "@phystack/phy-win32-arm64" "7.3.2"
+    "@phystack/phy-win32-x64" "7.3.2"
 
 "@phystack/hub-client@^6.24.3":
   version "6.24.3"
@@ -484,45 +484,45 @@
     "@phystack/socket.io-proxy" "6.24.3"
     socket.io-client "^4.8.4"
 
-"@phystack/phy-darwin-arm64@6.2.2":
-  version "6.2.2"
-  resolved "https://registry.yarnpkg.com/@phystack/phy-darwin-arm64/-/phy-darwin-arm64-6.2.2.tgz#411f11674eb632e7bd03512bcd19da09e63999fd"
-  integrity sha512-bbZAQsi0PjS1IE3W8MN5LBSPheRIe1HOdCmsROBCI6DWFcw3gVOAoYl8N8t8TMXnsLXedFtXZ/+uBsszNdgCaA==
+"@phystack/phy-darwin-arm64@7.3.2":
+  version "7.3.2"
+  resolved "https://registry.yarnpkg.com/@phystack/phy-darwin-arm64/-/phy-darwin-arm64-7.3.2.tgz#7a5fa628846cf7fc93ea2fdf32bdb14252378ef9"
+  integrity sha512-1Qmuno2G8l5g8g2wfsJzbj/mXEPuIDfvr1OzqaXrJj5MtJM+O/m8TxYY27MvOB62BFFL/LmabzgbuZNCw7pzTg==
 
-"@phystack/phy-darwin-x64@6.2.2":
-  version "6.2.2"
-  resolved "https://registry.yarnpkg.com/@phystack/phy-darwin-x64/-/phy-darwin-x64-6.2.2.tgz#48b69891cfa7c1466dc5d247771ef9d6fad7814b"
-  integrity sha512-OaeGmGL9Gu13Jb6ABNG0h2yiUHWkIbY04f2qoJjgokD70xd3imNZfJrPcY6ztCvkOJsFn4U2wLTxrlZ0PEnysg==
+"@phystack/phy-darwin-x64@7.3.2":
+  version "7.3.2"
+  resolved "https://registry.yarnpkg.com/@phystack/phy-darwin-x64/-/phy-darwin-x64-7.3.2.tgz#652701f0fda9824a78ebf636344443a14a055959"
+  integrity sha512-7nQpqat37JEsBnB5wE//w2HpjTg2T6Tgmo+G4aY79VCDAgodQ/VLQ8GZR+LI5ClU4Wa+vAhCFgCZ3l09S0RO2w==
 
-"@phystack/phy-linux-arm64-musl@6.2.2":
-  version "6.2.2"
-  resolved "https://registry.yarnpkg.com/@phystack/phy-linux-arm64-musl/-/phy-linux-arm64-musl-6.2.2.tgz#93db186a980d09e25bc17510a5e2d9e9a5ec2a06"
-  integrity sha512-AFnG9pXOxqY00Y6CiLXdFdvx0RFXxcUufi8MvOPBJm2Se1Ee5cDjR30VLFs6Vel6ti1M2LtDYEn1pxPtRgaWTw==
+"@phystack/phy-linux-arm64-musl@7.3.2":
+  version "7.3.2"
+  resolved "https://registry.yarnpkg.com/@phystack/phy-linux-arm64-musl/-/phy-linux-arm64-musl-7.3.2.tgz#51d3acca70e41e768a88698c7d7686767e37033d"
+  integrity sha512-Eb0o6eaNaT9JPTdFhaPj5rbRDv18bHRztz+rIe6li35A+7IlR9ICw3HcbeJu8G5ZBhw0LI96gw18EUHGTi0X5g==
 
-"@phystack/phy-linux-arm64@6.2.2":
-  version "6.2.2"
-  resolved "https://registry.yarnpkg.com/@phystack/phy-linux-arm64/-/phy-linux-arm64-6.2.2.tgz#36b8eb60ef92f1b706339f26a6fc587ffc87268f"
-  integrity sha512-KZdUOq8/yKAHNtgXbvlGuH+JHKWz+ETk/N3Hj+b2Yu7efD3KZsPbMnqiImMTr2iRlYo+DzKlFA3uER3sOsrWSQ==
+"@phystack/phy-linux-arm64@7.3.2":
+  version "7.3.2"
+  resolved "https://registry.yarnpkg.com/@phystack/phy-linux-arm64/-/phy-linux-arm64-7.3.2.tgz#fcb32413cdc144c5cd476fa722d5fb41760b977d"
+  integrity sha512-wf0AdPmbEeayRcKVT6/DBdsj4fYtcneaIrmwuAOsGQByo7FlBBCgc5v3fvIdaktFMRBtWMOqaC64/7HAZZoNuQ==
 
-"@phystack/phy-linux-x64-musl@6.2.2":
-  version "6.2.2"
-  resolved "https://registry.yarnpkg.com/@phystack/phy-linux-x64-musl/-/phy-linux-x64-musl-6.2.2.tgz#12e45b202697e95acfca71b38f4d3626c9d89824"
-  integrity sha512-4Eqy3pg7GozSKN92GJylurwnrCudMQfstfcEQ/CxwjVQT0pBElT5QhLEn8UzrYp74wxsyKmsGXL3ZSkU+v4qSA==
+"@phystack/phy-linux-x64-musl@7.3.2":
+  version "7.3.2"
+  resolved "https://registry.yarnpkg.com/@phystack/phy-linux-x64-musl/-/phy-linux-x64-musl-7.3.2.tgz#33e656d976851a4b29aad8d0cfc16ff8f6100a78"
+  integrity sha512-JvSwyPONIDqVzDP6lvt8df5yljkEnGE7f+Mt2c1MY7mhtFBtV157uqQjsww4nm903eDPSCk8w45vY8p/w61WOA==
 
-"@phystack/phy-linux-x64@6.2.2":
-  version "6.2.2"
-  resolved "https://registry.yarnpkg.com/@phystack/phy-linux-x64/-/phy-linux-x64-6.2.2.tgz#7d993e7dbc6799a764afc8dddecd589a9082339f"
-  integrity sha512-fkktVFyjBOwfYfIMn0Qesw31fsFBdaBrfAzzfAPtDvuxlyKDuNgkfP+huvl+Jwpvrhm2AGieEv5/srtSqqB+7g==
+"@phystack/phy-linux-x64@7.3.2":
+  version "7.3.2"
+  resolved "https://registry.yarnpkg.com/@phystack/phy-linux-x64/-/phy-linux-x64-7.3.2.tgz#1f11a8e1b5a42d517b1a771bfb0535b0bdb3b297"
+  integrity sha512-F1zMkWNRD876/amoFNVNDMdYbDrqP/fWrMNOIuhzOT573KkQ59TEaBata+L3WvioJiqZA1gUGguzeq+KZa03Mw==
 
-"@phystack/phy-win32-arm64@6.2.2":
-  version "6.2.2"
-  resolved "https://registry.yarnpkg.com/@phystack/phy-win32-arm64/-/phy-win32-arm64-6.2.2.tgz#b81c86c498922915a956a7e06facd61fe1912938"
-  integrity sha512-xklAGb3z3yDUKfqi+AFs0rDURp6ufOwl94UOmeFX+SFzDDer0N9T15xyWiawdDQOlTm5sc174dN9Bl1UhK6W7g==
+"@phystack/phy-win32-arm64@7.3.2":
+  version "7.3.2"
+  resolved "https://registry.yarnpkg.com/@phystack/phy-win32-arm64/-/phy-win32-arm64-7.3.2.tgz#1e6a5178164c61f86e11d798b1c1ca8f5ace43c7"
+  integrity sha512-gPPHmwM620HZ8gJUM+xpHudTGA4e3KEakCEDKwXZsB20HbtwOSeXpm7KbLmC++X3ZNDSyqj4kDQDZ/JWyOJ49A==
 
-"@phystack/phy-win32-x64@6.2.2":
-  version "6.2.2"
-  resolved "https://registry.yarnpkg.com/@phystack/phy-win32-x64/-/phy-win32-x64-6.2.2.tgz#e77fa6cda463e034e7fc92dbb11a849a05b625b7"
-  integrity sha512-Rcj4J3G5gC6W4dU+ocxVbR5wrUY9u9aP2H4tjsBn60tZwgLFjpyiuDfrftZ38u7pS2eoIvlp4il6hz6/bRB+zg==
+"@phystack/phy-win32-x64@7.3.2":
+  version "7.3.2"
+  resolved "https://registry.yarnpkg.com/@phystack/phy-win32-x64/-/phy-win32-x64-7.3.2.tgz#8002b1fcbbcf92ba822032043362bb52f359baf5"
+  integrity sha512-9XTQk2G44NqghQMLi0A0DVSrZwUzxGyyaS0yxOpNIBhVKQdZn3YQ4GvjNdIyqFXhtXTOCyXCMMSfl/MPXtwTUA==
 
 "@phystack/socket.io-proxy@6.24.3":
   version "6.24.3"
