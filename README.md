@@ -1,5 +1,8 @@
 # template-screen-react
 
+[![CI](https://github.com/phystack/template-screen-react/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/phystack/template-screen-react/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 Vite + React + TypeScript template for scaffolding new PhyStack screen apps via `@phystack/cli`.
 
 ## Overview
