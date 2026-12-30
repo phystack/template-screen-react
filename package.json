@@ -30,8 +30,8 @@
     "@ombori/grid-reports": "^3.37.4",
     "@phystack/hub-client": "^6.24.3",
     "events": "^3.3.0",
-    "react": "^18.2.0",
-    "react-dom": "^18.2.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "styled-components": "^5.3.5"
   },
   "devDependencies": {
@@ -39,7 +39,7 @@
     "@phystack/cli": "^6.2.2",
     "@phystack/ts-schema": "^5.1.0",
     "@types/node": "^24.6.0",
-    "@types/react": "^18.0.15",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^18.0.6",
     "@types/styled-components": "^5.1.25",
     "@vitejs/plugin-react": "^5.0.4",
