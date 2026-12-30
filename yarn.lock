@@ -457,10 +457,10 @@
     "@jridgewell/resolve-uri" "^3.1.0"
     "@jridgewell/sourcemap-codec" "^1.4.14"
 
-"@ombori/grid-reports@^3.37.4":
-  version "3.92.13"
-  resolved "https://registry.yarnpkg.com/@ombori/grid-reports/-/grid-reports-3.92.13.tgz#1f254dd031405d990cfe0529c84f3128a0df9079"
-  integrity sha512-IMhjoinTW7juTbH9xrslNno2WcLwF1uYQ7e1LXGlP0RXYGmddEhZmgpyL8FhD8emImSE8QX6EacEqevolp0/8g==
+"@ombori/grid-reports@^4.1.34":
+  version "4.1.34"
+  resolved "https://registry.yarnpkg.com/@ombori/grid-reports/-/grid-reports-4.1.34.tgz#dd17fda7d522ccbbf9ed43bfc9d668e9b58ab18f"
+  integrity sha512-xUlOy9nh7Z2Ty00LL3CJPyWg4G8/wUaHZHjApNHKUIJk/H9m3I/BTuYDcnfsOlSBECTGAFdlM/eUtdj+1eGX8Q==
 
 "@phystack/cli@^6.2.2":
   version "6.2.2"

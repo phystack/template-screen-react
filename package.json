@@ -26,7 +26,7 @@
     "upload-description": "phy app upload-description"
   },
   "dependencies": {
-    "@ombori/grid-reports": "^3.37.4",
+    "@ombori/grid-reports": "^4.1.34",
     "@phystack/hub-client": "^6.24.3",
     "events": "^3.3.0",
     "react": "^18.2.0",
